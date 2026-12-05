@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          if (
+            event &&
+            typeof event.filename === 'string' &&
+            event.filename.indexOf('chrome-extension://') === 0
+          ) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        },
+        true
+      );
+    </script>
+    <title>Restaurant OS — POS, KDS &amp; Operations ERP</title>
+    <meta name="description" content="Complete multi-branch Restaurant POS, Floor &amp; Table Management, Kitchen Display System (KDS), Recipe BOM Inventory, HR, and Accounts." />
+    <meta property="og:title" content="Restaurant OS — POS, KDS &amp; Operations ERP" />
+    <meta property="og:description" content="Complete multi-branch Restaurant POS, Floor &amp; Table Management, Kitchen Display System (KDS), Recipe BOM Inventory, HR, and Accounts." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

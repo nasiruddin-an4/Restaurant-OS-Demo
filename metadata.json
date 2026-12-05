@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant OS",
+  "description": "Complete multi-branch Restaurant POS, Floor & Table Management, Kitchen Display System (KDS), Recipe BOM Inventory, HR, Accounts, and Phase 1-2 Database Architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
