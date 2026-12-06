@@ -1252,12 +1252,19 @@ export const HrFinanceView: React.FC<HrFinanceViewProps> = ({
               className="hidden p-8 max-w-2xl mx-auto text-slate-900 bg-white"
             >
               <div className="border-b-2 border-slate-900 pb-4 mb-6 flex items-start justify-between">
-                <div>
-                  <h1 className="text-xl font-bold tracking-tight">Restaurant OS</h1>
-                  <p className="text-xs text-slate-600">
-                    {branch.name} · {branch.address}
-                  </p>
-                  <p className="text-xs text-slate-500">Phone: {branch.phone}</p>
+                <div className="flex items-center gap-3">
+                  <img
+                    src="/Restro%20Chef%20Hat%20Badge%20Logo.png"
+                    alt="Restro"
+                    className="w-12 h-12 object-contain"
+                  />
+                  <div>
+                    <h1 className="text-xl font-bold tracking-tight">Restro</h1>
+                    <p className="text-xs text-slate-600">
+                      {branch.name} · {branch.address}
+                    </p>
+                    <p className="text-xs text-slate-500">Phone: {branch.phone}</p>
+                  </div>
                 </div>
                 <div className="text-right">
                   <div className="text-sm font-bold uppercase tracking-wider">Employee Payslip</div>

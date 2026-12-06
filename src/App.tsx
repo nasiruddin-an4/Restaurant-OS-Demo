@@ -303,18 +303,20 @@ export default function App() {
   const renderSidebar = () => (
     <div className="h-full flex flex-col justify-between bg-white border-r border-slate-200 w-64">
       <div className="overflow-y-auto px-3 py-4 space-y-5">
-        <div className="px-2 space-y-1">
-          <div className="flex items-center justify-between">
-            <span className="text-lg font-bold tracking-tight text-slate-900 font-display whitespace-nowrap">
-              Restaurant OS
-            </span>
+        <div className="px-2 space-y-1.5">
+          <div className="flex items-center justify-between gap-2">
+            <img
+              src="/Restro%20Restaurant%20Management%20Logo.png"
+              alt="Restro — All-in-One Restaurant Management"
+              className="h-11 w-auto max-w-[176px] object-contain"
+            />
             <span
               title={
                 wsConnected
                   ? `WebSocket Connected (${connectedClients} active client${connectedClients === 1 ? '' : 's'})`
                   : 'Reconnecting WebSocket'
               }
-              className={`w-2 h-2 rounded-full ${
+              className={`w-2 h-2 rounded-full shrink-0 ${
                 wsConnected ? 'bg-emerald-500' : 'bg-amber-500'
               }`}
             />

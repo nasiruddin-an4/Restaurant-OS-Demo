@@ -51,19 +51,16 @@ export const RoleLauncherView: React.FC<RoleLauncherViewProps> = ({
       {/* Top Bar */}
       <header className="bg-white border-b border-slate-200 px-6 py-4">
         <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded-md bg-slate-900 text-white flex items-center justify-center font-bold text-sm">
-              R
-            </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <span className="text-base font-bold tracking-tight text-slate-900">
-                  Restaurant OS
-                </span>
-                <span className="text-[11px] font-mono px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200 text-slate-600">
-                  DEMO PORTAL
-                </span>
-              </div>
+          <div className="flex flex-wrap items-center gap-3">
+            <img
+              src="/Restro%20Restaurant%20Management%20Logo.png"
+              alt="Restro — All-in-One Restaurant Management"
+              className="h-11 w-auto object-contain"
+            />
+            <div className="flex flex-col items-start gap-1 pl-3 border-l border-slate-200">
+              <span className="text-[11px] font-mono px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200 text-slate-600">
+                DEMO PORTAL
+              </span>
               <div className="flex items-center gap-1.5 text-[11px] font-mono text-slate-500">
                 <Radio className={`w-3 h-3 ${wsConnected ? 'text-emerald-600' : 'text-amber-600'}`} />
                 <span>{wsConnected ? 'Live Sync Active' : 'Local Storage Mode'}</span>
